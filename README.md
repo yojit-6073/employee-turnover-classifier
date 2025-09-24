@@ -45,11 +45,11 @@ The performance of the models under different dataset variations is summarized b
 
 ### Table 2. Classification Scores for Imbalanced Data
 
-<img src="Images/imbalanced.png" height="300">
+<img src="Images/imbalanced_metrics.png" height="300">
 
 ### Table 3. Classification Scores for Undersampled Data with PCA
 
-<img src="Images/pca_undersampled.png.png" height="300">
+<img src="Images/pca_undersampled.png" height="300">
 
 ### Table 4. Classification Scores for Oversampled Data with PCA
 
